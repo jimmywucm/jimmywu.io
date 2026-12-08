@@ -249,7 +249,6 @@
   .pmeta em { color: var(--ink); }
   .pauthors { margin: 0 0 18px; }
   .plabel { font-family: "Antonio", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--gray); margin: 0 0 6px; }
-  .abstract { margin: 0; line-height: 1.65; }
   .panel-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .family { padding: 16px 0; border-top: 1px solid var(--rule); }
   .family:first-of-type { border-top: 0; padding-top: 0; }
@@ -586,8 +585,6 @@
 <template id="pub-chrono">
   <p class="pmeta"><em>Journal of Financial Economics</em> &middot; Vol. 185, Article 104374 &middot; 2026</p>
   <p class="pauthors">Songrun He, Linying Lv, Asaf Manela, and Jimmy Wu</p>
-  <p class="plabel">Abstract</p>
-  <p class="abstract" data-abstract="abs-chrono"></p>
   <div class="panel-actions">
       <a class="btn primary" href="https://www.sciencedirect.com/science/article/pii/S0304405X26001455" target="_blank" rel="noopener">Read on ScienceDirect &#8599;</a>
       <a class="btn" href="https://doi.org/10.1016/j.jfineco.2026.104374" target="_blank" rel="noopener">DOI: 10.1016/j.jfineco.2026.104374</a>
@@ -596,8 +593,6 @@
 <template id="pub-colors">
   <p class="pmeta"><em>Review of Financial Studies</em> &middot; Forthcoming</p>
   <p class="pauthors">Lina Han, Xing Huang, Ohad Kadan, and Jimmy Wu</p>
-  <p class="plabel">Abstract</p>
-  <p class="abstract" data-abstract="abs-colors"></p>
   <div class="panel-actions">
       <a class="btn primary" href="https://academic.oup.com/rfs/advance-article/doi/10.1093/rfs/hhag038/8660475" target="_blank" rel="noopener">Read on Oxford Academic &#8599;</a>
       <a class="btn" href="https://doi.org/10.1093/rfs/hhag038" target="_blank" rel="noopener">DOI: 10.1093/rfs/hhag038</a>
@@ -606,8 +601,6 @@
 <template id="wp-instruct">
   <p class="pmeta">Working paper &middot; SSRN</p>
   <p class="pauthors">Songrun He, Linying Lv, Asaf Manela, and Jimmy Wu</p>
-  <p class="plabel">Abstract</p>
-  <p class="abstract" data-abstract="abs-instruct"></p>
   <div class="panel-actions">
       <a class="btn primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747" target="_blank" rel="noopener">Read on SSRN &#8599;</a>
   </div>
@@ -615,8 +608,6 @@
 <template id="wp-perplexity">
   <p class="pmeta">Working paper</p>
   <p class="pauthors">Jimmy Wu</p>
-  <p class="plabel">Abstract</p>
-  <p class="abstract" data-abstract="abs-perplexity"></p>
   <div class="panel-actions">
       <a class="btn primary" href="papers/news-perplexity.pdf" target="_blank" rel="noopener" data-overlay="pdf" data-src="papers/news-perplexity.pdf" data-title="News Perplexity">Read the paper (PDF)</a>
   </div>
@@ -754,9 +745,6 @@
         l.title = `Knowledge cutoff: December 31, ${y}`;
         li.append(l); ul.append(li);
       }
-    });
-    pBody.querySelectorAll('[data-abstract]').forEach(el => {
-      el.textContent = document.querySelector(`#${el.dataset.abstract} .callout-text`).textContent;
     });
     document.getElementById('panel-title').innerHTML = a.dataset.title;
     const nt = document.getElementById('panel-newtab');
