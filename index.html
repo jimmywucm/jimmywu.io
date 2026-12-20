@@ -412,24 +412,24 @@
       <ol class="papers">
 
         <li class="paper">
-          <p class="paper-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747" target="_blank" rel="noopener" data-overlay="panel" data-panel="wp-instruct" data-title="Instruction Tuning Chronologically Consistent Language Models" data-site="SSRN">Instruction Tuning Chronologically Consistent Language Models</a></p>
+          <p class="paper-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747" target="_blank" rel="noopener" data-overlay="panel" data-panel="wp-instruct" data-title="Chronologically Consistent Reasoning Models" data-site="SSRN">Chronologically Consistent Reasoning Models</a></p>
           <p class="authors">with <a href="https://www.songrunhe.com/" target="_blank" rel="noopener" data-overlay="panel" data-panel="person-songrun" data-title="Songrun He">Songrun He</a>, <a href="https://www.linyinglv.com/" target="_blank" rel="noopener" data-overlay="panel" data-panel="person-linying" data-title="Linying Lv">Linying Lv</a>, and <a href="https://asaf.manela.org/" target="_blank" rel="noopener" data-overlay="panel" data-panel="person-asaf" data-title="Asaf Manela">Asaf Manela</a></p>
           <p class="venue">Working paper</p>
           <ul class="links">
             <li><button type="button" class="cite-btn">Cite</button></li>
             <li><button type="button" class="abs-btn" aria-expanded="false" aria-controls="abs-instruct">Abstract</button></li>
-            <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747" target="_blank" rel="noopener" data-overlay="panel" data-panel="wp-instruct" data-title="Instruction Tuning Chronologically Consistent Language Models" data-site="SSRN">Working Paper</a></li>
+            <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747" target="_blank" rel="noopener" data-overlay="panel" data-panel="wp-instruct" data-title="Chronologically Consistent Reasoning Models" data-site="SSRN">Working Paper</a></li>
             <li><a href="https://huggingface.co/manelalab/collections" target="_blank" rel="noopener" data-overlay="panel" data-panel="models-instruct" data-title="Models: ChronoGPT-instruct" data-site="Hugging Face">Models</a></li>
           </ul>
           <div class="abstract-callout" id="abs-instruct" hidden>
             <p class="callout-label">Abstract</p>
-            <p class="callout-text">We introduce a family of chronologically consistent, instruction-following large language models to eliminate lookahead bias. Each model is trained only on data available before a clearly defined knowledge-cutoff date, ensuring strict temporal separation from any post-cutoff data. The resulting framework offers (i) a simple, conversational chat interface, (ii) fully open, fixed model weights that guarantee replicability, and (iii) a conservative lower bound on forecast accuracy, isolating the share of predictability that survives once training leakage is removed. Together, these features provide researchers with an easy-to-use generative AI tool useful for a wide range of prediction tasks that is free of lookahead bias.</p>
+            <p class="callout-text">Language models trained on text written after a prediction date suffer from lookahead bias, yet training only on earlier text leaves far less data. We train 27 annual vintages (1999&ndash;2025) of chronologically consistent 8-billion-parameter chat and reasoning models, restricting pretraining, instruction tuning, and reasoning training to text available before each cutoff. Our models outperform other point-in-time models on standard benchmarks and leak no future knowledge. In a prompt-based stock return prediction setting, our reasoning model achieves a long-short Sharpe ratio of 2.05, against 0.70 for the same weights with reasoning switched off and &minus;0.51 for the instruction-tuned model, even though its reasoning training uses only math problems. A vintage with an extra year of hindsight achieves no more. This performance represents 55&ndash;66% of the Sharpe ratios achieved by chronologically inconsistent Llama-3.1-8B-Instruct and Qwen3-8B trained on substantially more data. Using our reasoning model as a lookahead-free benchmark around these models&rsquo; knowledge cutoffs, we estimate that lookahead accounts for 13% of their pre-cutoff Sharpe ratios, with a one-sided 95% upper confidence bound of 46%. Our findings suggest that test-time compute can offset much of the data shortage that chronological consistency imposes.</p>
           </div>
-          <div class="cite-data" data-key="He_Lv_Manela_Wu_2025_InstructionTuning">
-            <div class="fmt">He, Songrun, Linying Lv, Asaf Manela, and Jimmy Wu. 2025. &ldquo;Instruction Tuning Chronologically Consistent Language Models.&rdquo; Working paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747.</div>
-            <pre class="bib">@unpublished{He_Lv_Manela_Wu_2025_InstructionTuning,
+          <div class="cite-data" data-key="He_Lv_Manela_Wu_2025_ReasoningModels">
+            <div class="fmt">He, Songrun, Linying Lv, Asaf Manela, and Jimmy Wu. 2025. &ldquo;Chronologically Consistent Reasoning Models.&rdquo; Working paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747.</div>
+            <pre class="bib">@unpublished{He_Lv_Manela_Wu_2025_ReasoningModels,
   author = {He, Songrun and Lv, Linying and Manela, Asaf and Wu, Jimmy},
-  title  = {Instruction Tuning Chronologically Consistent Language Models},
+  title  = {Chronologically Consistent Reasoning Models},
   year   = {2025},
   note   = {Working paper},
   url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747}
